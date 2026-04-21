@@ -1,0 +1,55 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* [cite: 40] */
+    background-color: #f4f7f6; /* [cite: 40] */
+    margin: 0; /* [cite: 39] */
+    color: #333; /* [cite: 41] */
+}
+
+.perfil-header {
+    background: #2c3e50; /* [cite: 45] */
+    color: white; /* [cite: 46] */
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centrado con Flexbox [cite: 63] */
+}
+
+.foto {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Foto circular */
+    border: 4px solid white;
+    margin-bottom: 10px;
+}
+
+.contenedor {
+    width: 85%; /* [cite: 56] */
+    margin: 20px auto; /* [cite: 57] */
+    background: white; /* [cite: 58] */
+    padding: 30px; /* [cite: 59] */
+    border-radius: 8px; /* [cite: 60] */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* [cite: 61] */
+}
+
+.seccion {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+}
